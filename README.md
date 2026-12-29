@@ -100,3 +100,7 @@ AuraX/
 
 - **Frontend:** `npm run build` (outputs `frontend/dist`), then deploy it to any static host (for example Vercel) with `VITE_API_URL` pointing at the backend.
 - **Backend:** run `npm start` in `backend/` on Render, Railway or similar, with `GEMINI_API_KEY`, `FRONTEND_URL` and `NODE_ENV=production` set.
+
+## License
+
+The code is released under the [MIT License](LICENSE).
